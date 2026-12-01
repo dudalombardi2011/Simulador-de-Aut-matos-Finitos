@@ -1,10 +1,6 @@
 # Simulador de autômatos finitos
 Universidade SENAI CIMATEC | Engenharia da Computação | Teoria da Computação
 
-## Execução
-1. Extraia o ZIP em uma pasta.
-2. Abra `index.html` no Chrome, Edge ou Firefox. Não é necessário instalar bibliotecas ou acessar a internet.
-
 ## Arquivos
 - `index.html`: código-fonte completo (HTML, CSS e JavaScript).
 - `AFD.json` e `AFN.json`: modelos do experimento.
